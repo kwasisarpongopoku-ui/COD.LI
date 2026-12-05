@@ -1,0 +1,140 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+header{
+    display: flex;
+    justify-content: space-between;  
+    padding: 50px;  
+}
+header h1{
+    margin-top: 40px;
+}
+
+body{
+    background: url(BgChrist.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+a{
+    text-decoration: none;
+    color: white
+}
+a:hover{
+    color:rgb(231, 180, 11);
+}
+
+.my-section{
+    transition: transform 0.3s ease;
+}
+.my-section:hover{
+    transform: translateY(-10px);
+}
+
+#First-Project{
+    Background: url(Einstein.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    padding: 4rem;
+    border-radius: 20px;
+    margin: 20px;
+    margin-bottom: 40px;
+}
+#Second-Project{
+    background: url(Screenshot_9-8-2026_10502_www.youtube.com.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    padding: 4rem;
+    border-radius: 20px;
+    margin: 20px;
+    margin-bottom: 40px;
+}
+
+#Third-Project{
+    Background: url(Survey\ Form\ Homework\ \(1\).png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    padding: 4rem;
+    border-radius: 20px;
+    margin: 20px;
+    margin-bottom: 40px;
+}
+
+#Fourth-Project{
+    Background: url(Baakground\ img.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    padding: 4rem;
+    border-radius: 20px;
+    margin: 20px;
+    margin-bottom: 40px;
+}
+
+#Fifth-Project{
+    Background: url(flowers/Bleeding-Hearts.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    padding: 4rem;
+    border-radius: 20px;
+    margin: 20px;
+    margin-bottom: 40px;
+}
+
+#Sixth-Project{
+    Background: url(Photos-Food/Foodhub.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    padding: 4rem;
+    border-radius: 20px;
+    margin: 20px;
+    margin-bottom: 40px;
+}
+
+#Seventh-Project{
+    Background: url(Medwebg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    padding: 4rem;
+    border-radius: 20px;
+    margin: 20px;
+    margin-bottom: 40px;
+}
+
+/* #Fourth-Project{
+    Background: url(Baakground\ img.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    padding: 4rem;
+    border-radius: 20px;
+    margin: 20px;
+    margin-bottom: 40px;
+} */
+h2{
+    padding: 4rem;
+    color: #fff;
+}
+footer{
+    align-items: center;
+    text-align: center;
+    font-size: 20px;
+    color: #fff;
+}
+
