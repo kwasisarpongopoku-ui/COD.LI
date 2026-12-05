@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+}
+
+a{
+    text-decoration: none;
+    color: white
+}
+
+#First-Project{
+    Background: url(Einstein.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    padding: 4rem;
+    border-radius: 20px;
+    margin: 20px;
+    margin-bottom: 40px;
+}
+
+#Second-Project{
+    background: url(Warrior.mp4);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    padding: 4rem;
+    border-radius: 20px;
+    margin: 20px;
+    margin-bottom: 40px;
+}
+a:hover{
+    color:azure;
+}

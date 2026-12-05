@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meditation Website</title>
+    <link rel="stylesheet" href="style-medweb.css">
+</head>
+
+
+<body>
+    <header><h1>Welcome to a Meditation website</h1></header>
+    <div class="video">
+        <video autoplay muted loop id="bg-video">
+            <source src="./Photos/rain.mp4" type="video/mp4">
+        </video>
+    </div>
+    <div classs="app">
+        <div id="focus-heading" classs="focus-heading">
+            <h1>FOCUS ON BREATHING</h1>
+        </div>
+        <div class="focus">
+            <div>
+            </div>
+        </div>
+        <div id="focus-text" class="focus-text">
+            <h2>Inhale through your nose as the circle expands,<br />
+        hold your breath, <br /> and then exhale through your mouth as it contracts.</br>
+      Repeat this as needed.</h2>
+        </div>
+        <div class="audio">
+            <img src="/Photos/pause-button.png" alt="pause" onclick="pause()">
+
+      <img src="/Photos/volume-down.png" alt="Down" onclick="down()">
+
+      <input type="range" min="1" max="100" value="100" id="VRange">
+
+      <img src="/Photos/volume-up.png" alt="Up" onclick="up()">
+
+      <img src="/Photos/play-button.png" alt="play" onclick="play()">
+      <script>
+        function down() {
+          // Decrease the volume of the 'player' element by 0.1 (10%)
+          document.getElementById('player').volume -= 0.1;
+          // Update the value of the 'VRange' range input to reflect the updated volume
+          document.getElementById('VRange').value = document.getElementById('player').volume * 100
+        }
+        function up() {
+          // Increase the volume of the 'player' element by 0.1 (10%)
+          document.getElementById('player').volume += 0.1;
+          // Update the value of the 'VRange' range input to reflect the updated volume
+          document.getElementById('VRange').value = document.getElementById('player').volume * 100
+        }
+        function play() {
+          // Play the media player element with the ID 'player'
+          document.getElementById('player').play();
+        }
+        function pause() {// pause the media player element with the ID 'player'
+          document.getElementById('player').pause()
+        }
+       </script>
+        </div>
+        <div class="video-button">
+            <img src="/Photos/beach.png" alt="Beach" onclick="videoUrl('./Photos/beach.mp4','./Photos/beach.mp3')">
+            <script>
+            function videoUrl(src_video, src_audio) {
+            // Update the source URL of the video element with ID 'bg-video'
+            document.getElementById('bg-video').src = src_video;
+            // Update the source URL of the audio element with ID 'player'
+            document.getElementById('player').src = src_audio;//set audio url
+            };
+            </script>
+            <img src="/Photos/rain.png" alt="Rain" onclick="videoUrl('./Photos/rain.mp4','./Photos/rain.mp3')">
+            <img src="/Photos/nature.png" alt="Nature" onclick="videoUrl('./Photos/nature.mp4','./Photos/nature.mp3')">
+        </div>
+
+    </div>
+</body>
+</html>

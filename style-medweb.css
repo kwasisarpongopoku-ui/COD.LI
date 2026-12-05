@@ -1,0 +1,156 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family:Arial, Helvetica, sans-serif;
+}
+body h1{
+    text-align: center;
+    padding: 10px;
+}
+
+.video{
+    /* width of video to 100% of viewport height(vh) */
+    width: 100vw;
+    height: 100vh;
+    /* remains in a fixed position even when the user scrolls the webpage */
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    z-index: -1;
+
+}
+
+.video video{
+    /* position at center */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    /* should be at least as wide as its containing element */
+    min-width: 100%;
+    min-height: 100%;
+}
+
+.app{
+    display: grid;
+    /* creaate 6 rows, 4 columns with name */
+    /* h-heading, f-focus, s-text */
+    /* a-audio v-video button */
+    grid-template-areas: 
+    "h h h h h v"
+    "f f f f f v"
+    "s s s s s v"
+    "a a a a a v";
+}
+
+/* focus */
+.focus{
+    /* f- focus area */
+    /* places the element within a grid area named 'f' */
+    grid-area: f;
+    /* sets the width to 80% of the vw */
+    width: 80vw;
+    /* sets the height to 50% of the vh */
+    height: 50vh;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    opacity: 0.;
+}
+
+.focus div{
+    background-color: lightsteelblue;
+    width: 10px;
+    height: 20px;
+    margin-left: 250px;
+    border-radius: 50%;
+    display: inline-block;
+    animation: breath 8s ease infinite none running;
+}
+
+@keyframes breath{
+    25%,
+    50%{
+        background-color: #54e316;
+        width: 300px;
+        height: 300px;
+        border-radius: 50%;
+    }
+}
+
+
+.focus-heading{
+    grid-area: h;
+    width: 80vw;
+    height:10vh;
+    margin-left: 0vw;
+    margin-top: 1vw;
+    color: #fff;
+    font-size: 5vh;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+
+.focus-text{
+    grid-area: s;
+    width: 70vw;
+    height: 20vh;
+    padding-left: 12vw;
+    margin-left: left;
+    color: #fff;
+    display: grid; 
+    text-align: center;   
+    justify-content: center;
+    align-items: center;
+}
+
+.audio{
+    grid-area: a;
+    width: 80vw;
+    height: 20vh;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    opacity: 0.5;
+    margin-left: 0vw;
+
+}
+
+.audio img{
+    width: 50px;
+    cursor: pointer;
+}
+
+.video button{
+    grid-area: v;
+    width: 20vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    padding: 10% 0;
+    opacity: 0.5;
+}
+
+.video button img{
+    width: 75px;
+    cursor: pointer;
+    filter: drop-shadow(0px 0px 15px #222);
+}
+
+html{
+    height: 100%;
+    width: 100%;
+}
+
+
+.video{
+    width: 100vw;
+    height: 100vh;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    z-index: -1;
+}

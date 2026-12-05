@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Gallery-Jackal</title>
+    <link rel="stylesheet" href="style.photogallery.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#animal-gallery">Animal Gallery</a></li>
+                <li><a href="#blossoms-gallery">Blossom Gallery</a></li>
+                <li><a href="#slider-gallery">Slider Gallery</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+<!-- Animal Gallery - Flex layout -->
+    <main>
+        <section id="animal-gallery" class="fluid">
+            <h1>Cute Animals Gallery 😸</h1>
+            <div class="fluid-container">
+                <img src="/cute/cute1.png" height="150" width="250">
+                <img src="/cute/cute2.png" height="150" width="250">
+                <img src="/cute/cute4.png" height="150" width="250">
+                <img src="/cute/cute3.png" height="150" width="250">
+                <img src="/cute/cute5.png" height="150" width="250">
+                <img src="/cute/cute6.png" height="150" width="250">
+                <img src="/cute/cute7.png" height="150" width="250">
+                <img src="/cute/cute8.png" height="150" width="250">
+                <img src="/cute/cute9.png" height="150" width="250">
+                <img src="/cute/cute10.png" height="150" width="250">
+            </div>
+        </section>
+
+
+<!-- Blossom gallery - Use grid layout -->
+        <section id="blossoms-gallery">
+            <h1 class="card-h1">Beautiful Blossoms Gallery</h1>
+            <div class="card-grid">
+                <a href="#">
+                    <div class="photo-card">
+                        <div class="img-box">
+                            <img src="/flowers/Rose.jpg" class="card-img" width=200 loading="lazy">
+                        </div>
+                        <div class="card-content">
+                            <p class="photo-text">
+                                Red roses often symbolize love and passsion. 
+                                Roses come in a variety of colours including red, yellow, pink, white and orange.
+                            </p>
+                        </div>
+                    </div>
+                </a>
+                <a href="#">
+                    <div class="photo-card">
+                        <div class="img-box">
+                            <img src="/flowers/Cherry-Blossom.jpg" class="card-img" width=200 loading="lazy">
+                        </div>
+                        <div class="card-content">
+                            <p class="photo-text">
+                                Cherry blossoms hold cultural significance in various countries, especially in Japan.
+                                They symbolize the transient nature of life.
+                            </p>
+                        </div>
+                    </div>
+                </a>
+                <a href="#">
+                    <div class="photo-card">
+                        <div class="img-box">
+                            <img src="/flowers/dAHLIA.jpg" class="card-img" width=200 loading="lazy">
+                        </div>
+                        <div class="card-content">
+                            <p class="photo-text">
+                               Dahlia is a popular flower in the world and among lovers because they come in a wide
+                               range of sizes and colours, attracting a large number of people. With its lovely heart shape, this flower manages to capture the attention of all.These
+                               are the ideal sign of love. 
+                            </p>
+                        </div>
+                    </div>
+                </a>
+                <a href="#">
+                    <div class="photo-card">
+                        <div class="img-box">
+                            <img src="/flowers/Gazania.jpg" class="card-img" width=200 loading="lazy">
+                        </div>
+                        <div class="card-content">
+                            <p class="photo-text">
+                                Famous flowers Gazania, also known as treasure flowers, are native to South Africa and
+                                bloom in a variety of bright colours with a long stem.
+                            </p>
+                        </div>
+                    </div>
+                </a>
+                <a href="#">
+                    <div class="photo-card">
+                        <div class="img-box">
+                            <img src="/flowers/orchid-Purple.jpg" class="card-img" width=200 loading="lazy">
+                        </div>
+                        <div class="card-content">
+                            <p class="photo-text">
+                                The elegant orchids, one of the world's largest flowering plant families Orchids are
+                                found almost everywhere on the planet
+                            </p>
+                        </div>
+                    </div>
+                </a>
+                <a href="#">
+                    <div class="photo-card">
+                        <div class="img-box">
+                            <img src="/flowers/Tulip.jpg" class="card-img" width=200 loading="lazy">
+                        </div>
+                        <div class="card-content">
+                            <p class="photo-text">
+                                Tulips come in over 3000 different varieties from 150 different species, making them
+                                one of the most elegant flowers in the world.
+                            </p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+
+<!-- Slider Gallery -->
+        <section id="slider-gallery">
+            <h1>
+                Slider Gallery
+            </h1>
+            <div class="slider">
+                <span id="slide-1">
+                    <img src="/space-20260912T141511Z-1-001/space1.png" class="slide" width="250" height="250"/>
+                </span>
+                <span id="slide-2">
+                    <img src="/nature.jpg" class="slide" width="250" height="250"/>
+                </span>
+                <span id="slide-3">
+                    <img src="/dock.jpg" class="slide" width="250" height="250"/>
+                </span>
+            </div>
+            <div class="buttons">
+                <a href="#slide-1"></a>
+                <a href="#slide-2"></a>
+                <a href="#slide-3"></a>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
